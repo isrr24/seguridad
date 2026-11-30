@@ -80,7 +80,7 @@ En dos líneas: ¿qué se ve por la calle y qué NO se ve?
     
    
   Del **mismo ataque** (la inyección a la web): ¿qué ve el vigilante de la red (el IDS) y qué ve el portero de la web? ¿Por  
-   
+   Suricata mira la red y WAF lee las peticiones que hacen a la web.
     
    
      
