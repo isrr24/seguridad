@@ -10,6 +10,6 @@ banaction = nftables-multiport
 enabled = true
 logpath = /var/log/auth.log
 backend = auto
-maxretry = 2
+maxretry = 3
 findtime = 10m
 bandtime = 1h
