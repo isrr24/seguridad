@@ -92,11 +92,12 @@ En dos líneas: ¿qué se ve por la calle y qué NO se ve?
     
    
   **Bloque D · La nota del servidor (D0 y D4)**  
-   
+ 
     
    
   Nota del análisis **antes** de bastionar (D0):  
-   
+     57
     
    
   Nota **después** (D4). ¿Por qué no llega a 100? ¿Significa que el servidor sigue inseguro? Comenta un aviso que siga saliendo.  
+   63. No llega a 100 por muchas recomendaciones que no me afectan en mi trabajo.
